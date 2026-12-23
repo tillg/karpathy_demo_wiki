@@ -1,7 +1,7 @@
 ---
 type: topic
 tags: [guide, demo]
-updated: 2026-11-16
+updated: 2026-12-23
 sources: []
 related: [index, log, brew-ratio, homeomorphism, avalanche-safety-kit, aeropress]
 ---
@@ -384,6 +384,22 @@ and shows on your other devices too.
 Both wait as **Queued**; tap **✏️** on the joke to take it back into the box. When the summary is done, the brewer
 question goes out by itself.
 
+**In a hurry?** **Ctrl+Enter** (⌘+Enter on a Mac), or the **↑** button on a queued bubble, interrupts the answer and
+sends your message right away. What the AI wrote so far stays in the chat.
+
+While an answer grows you can scroll up and read; the chat stays where you are and follows again once you scroll back
+to the end.
+
+*Try it:* ask for the long summary again, type *"Stop, only the [[aeropress]] page please."* and press Ctrl+Enter.
+
+### Several chats at once
+
+Each chat works on its own: start a question in one, go back to the list, open a new chat and ask something else. The
+list marks every chat that is still **Running**. Two chats can change the same note, so give them different pages.
+
+*Try it:* ask one chat *"Summarize every coffee page in the vault."* and, while it works, a second one *"What is a
+[[homeomorphism]]?"* Both answer at the same time.
+
 ### Chat titles
 
 A new chat is named after your first message. After your second message the AI gives the chat a real title that
@@ -562,6 +578,8 @@ While a conflict is open, the AI can read but not change notes.
 - **iPad and desktop:** the file tree, the note and the chat side by side.
 - **Offline:** the notes you opened before stay readable. Edits wait on the device; search and chat need a
   connection.
+- **No server?** A bar at the top tells you when the server doesn't answer although you have a network. Usually
+  Tailscale is off. *Try it:* switch Tailscale off and open the app; switch it on again and the bar goes away.
 
 ## 17. Ingest from the inbox
 
